@@ -43,6 +43,7 @@ console.log(selectedWord);
 
 ## Bronnen
 [window.alert -methode](https://sebhastian.com/display-javascript-variable-html/)
+[.length](https://www.w3schools.com/jsref/jsref_length_string.asp)
 
 
 
