@@ -18,6 +18,10 @@ Het idee is dat gebruikers van de chatroom kunnen meedoen aan een galgje spellet
 ![2022-04-25 (1)](https://user-images.githubusercontent.com/97689634/165068227-62c0aa6e-a946-4a43-a199-68640098f18a.png)
 ![2022-04-25 (3)](https://user-images.githubusercontent.com/97689634/165068358-f4121dc0-1243-4e32-a310-716d8cf06935.png)
 
+## Bouwen van de code
+![2022-04-25 (4)](https://user-images.githubusercontent.com/97689634/165075186-cc473f65-024a-447f-b991-cdd19dbe65d4.png)
+![2022-04-25 (11)](https://user-images.githubusercontent.com/97689634/165077357-8b7f5049-cccb-4865-8d5c-c6066cd1d83b.png)
+
 
 
 
