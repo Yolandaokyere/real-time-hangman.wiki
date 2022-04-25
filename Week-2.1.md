@@ -40,6 +40,17 @@ console.log(selectedWord);
 }
 ```
 ![2022-04-25 (22)](https://user-images.githubusercontent.com/97689634/165083436-8ee5c513-4941-4067-b2a7-901a257d73b3.png)
+### Het aantal letters met '_ _ _ _'
+Voor het galgje spel een '_ _ _ _' zetten dat gaat weergeven hoeveel letters er zijn van het gekozen woord.
+```
+{
+// Nu wordt er door het woord (selectedWord.length) geloopt. Voor elk letter van het woord zet het een ' _ '
+for (var i = 0; i < selectedWord.length; i++) {
+  letters[i] = "_";
+  console.log(letters[i]);
+}
+```
+![2022-04-25 (27)](https://user-images.githubusercontent.com/97689634/165088968-cd74865c-a541-4488-9263-cea2925a78cb.png)
 
 ## Bronnen
 [window.alert -methode](https://sebhastian.com/display-javascript-variable-html/)
