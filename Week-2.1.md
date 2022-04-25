@@ -50,11 +50,11 @@ for (var i = 0; i < selectedWord.length; i++) {
   console.log(letters[i]);
 }
 ```
-![2022-04-25 (27)](https://user-images.githubusercontent.com/97689634/165088968-cd74865c-a541-4488-9263-cea2925a78cb.png)
+![image](https://user-images.githubusercontent.com/97689634/165089293-08a03c7e-4b4e-465b-8a99-401e845954bb.png)
 
 ## Bronnen
-[window.alert -methode](https://sebhastian.com/display-javascript-variable-html/)
-[.length](https://www.w3schools.com/jsref/jsref_length_string.asp)
+* [window.alert -methode](https://sebhastian.com/display-javascript-variable-html/)
+* [.length](https://www.w3schools.com/jsref/jsref_length_string.asp)
 
 
 
